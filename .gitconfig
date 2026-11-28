@@ -4,8 +4,6 @@
 	enabled = true
 [pull]
 	rebase = true
-[pager]
-	diff = leaf diff
 [gpg]
 	format = ssh
 [include]
