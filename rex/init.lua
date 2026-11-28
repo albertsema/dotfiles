@@ -6,7 +6,7 @@ require("keys")
 
 -- >>> leaf >>>
 -- Managed by `leaf rex install`; `leaf rex uninstall` removes it.
--- plugin: dbd96079ad70c4c6
-dofile("/Users/amatabar/.config/rex/plugins/leaf/init.lua").setup({ bin = { "/opt/homebrew/bin/leaf" } })
+-- plugin: 4ba1d6441a3165f9
+dofile(os.getenv("HOME") .. "/.config/rex/plugins/leaf/init.lua").setup({ bin = { "/opt/homebrew/bin/leaf" } })
 -- open: idle classic
 -- <<< leaf <<<
