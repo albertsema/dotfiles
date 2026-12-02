@@ -4,12 +4,14 @@
 # `on-window-detected` rules in aerospace.toml only fire for new windows.
 # Keep the table below in sync with those rules.
 #
-#   1 Google Chrome            A Docker
-#   2 Rex                      B Mimestream
-#   3 Zed                      C Slack / Teams / Discord
-#   4 Claude                   D Linear
-#   5 Codex                    E Inkdrop
-#   F YouTube (Chrome PWA)     G 1Password / Zoom / Webex
+#   1 Google Chrome            A Mimestream
+#   2 Rex                      B Slack / Teams / Discord / Zoom / Webex
+#   3 Zed                      C Linear
+#   4 Claude                   D Reflect
+#   5 Codex                    E YouTube (Chrome PWA)
+#   6 Amp                      F 1Password
+#   7 VS Code
+#   8, 9 free
 #
 # Monitor placement is handled by workspace-to-monitor-force-assignment.
 #
@@ -28,17 +30,18 @@ fi
 # Format: workspace|pattern
 MAPPING=(
     '1|com\.google\.Chrome '
-    '2|com\.superlogical\.rex'
-    '3|dev\.zed\.Zed'
-    '4|com\.anthropic\.claudefordesktop'
-    '5|com\.openai\.codex'
-    'A|com\.docker\.docker|com\.electron\.dockerdesktop'
-    'B|com\.mimestream\.Mimestream'
-    'C|com\.tinyspeck\.slackmacgap|com\.microsoft\.teams2|com\.hnc\.Discord'
-    'D|com\.linear '
-    'E|info\.pkpk\.inkdrop'
-    'F|^[^ ]+ YouTube$'
-    'G|com\.1password\.1password|us\.zoom\.xos|webex'
+    '2|com\.superlogical\.rex '
+    '3|dev\.zed\.Zed '
+    '4|com\.anthropic\.claudefordesktop '
+    '5|com\.openai\.codex '
+    '6|com\.ampcode\.amp\.macos '
+    '7|com\.microsoft\.VSCode '
+    'A|com\.mimestream\.Mimestream '
+    'B|com\.tinyspeck\.slackmacgap |com\.microsoft\.teams2 |com\.hnc\.Discord |us\.zoom\.xos |Cisco-Systems\.Spark '
+    'C|com\.linear '
+    'D|app\.reflect\.desktop '
+    'E|^[^ ]+ YouTube$'
+    'F|com\.1password\.1password '
 )
 
 windows=$(aerospace list-windows --all --format '%{window-id} %{app-bundle-id} %{app-name}')
