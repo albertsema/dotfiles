@@ -12,10 +12,10 @@ for sid in 1 2 3 4 5 6 7 8 9 A B C D E F; do
                               icon.padding_right=22                         \
                               label.padding_right=33                        \
                               icon.highlight_color=$RED                     \
-                              background.color=0x44ffffff \
+                              background.color=0x00ffffff \
                               background.corner_radius=5 \
                               background.height=30 \
-                              background.drawing=off                         \
+                              background.drawing=on                          \
                               label.font="sketchybar-app-font:Regular:16.0" \
                               label.background.height=30                    \
                               label.background.drawing=on                   \
